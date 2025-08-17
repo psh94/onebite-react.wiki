@@ -21,8 +21,7 @@ App.jsx
 자식 컴포넌트
 Main.jsx, Header.jsx, Footer.jsx ...
 
-main.jsx에 나타내주는 컴포넌트
-App.jsx -> root 컴포넌트
+부모 컴포넌트 중에 최상위에 있는것 -> root 컴포넌트
 
 
 <br>
