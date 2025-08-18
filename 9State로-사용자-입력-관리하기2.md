@@ -1,5 +1,3 @@
-State로 사용자 입력 관리하기2
-
 ```
 import { useState } from "react";
 // 간단한 회원가입 폼
